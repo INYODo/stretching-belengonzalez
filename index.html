@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stretching Consciente | Belén González - Espacio INYO</title>
+    <title>Stretching Consciente | Espacio INYO</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
@@ -93,7 +93,7 @@
     </label>
     <label id="menu-overlay" for="menu-toggle" class="fixed inset-0 bg-stone-900/20 backdrop-blur-sm z-40 hidden"></label>
 
-    <!-- BADGE FLOTANTE NO INVASIVO (ESTILO HIIT / CALISTENIA) -->
+    <!-- BADGE FLOTANTE NO INVASIVO -->
     <div id="floatingPlanesTrigger" class="fixed bottom-8 left-6 z-40 max-w-[275px] sm:max-w-xs bg-stone-900/95 backdrop-blur-md text-white p-4 rounded-2xl shadow-2xl border border-stone-700 transition-all duration-500 transform hover:scale-[1.02]">
         <button onclick="document.getElementById('floatingPlanesTrigger').style.display='none'" class="absolute top-2.5 right-2.5 text-stone-400 hover:text-white transition-colors text-xs p-1" title="Cerrar">
             <i class="fa-solid fa-xmark text-sm"></i>
@@ -104,7 +104,7 @@
         </div>
         <h4 class="brand-font text-xs text-white font-bold mb-1 leading-snug tracking-wider">Planes & Modalidades Stretching</h4>
         <p class="text-[11px] text-stone-300 italic mb-3 leading-relaxed">
-            Clases regulares con Belén, <strong>Clase de Prueba bonificable</strong> y combos de recuperación.
+            Consciente con Belén, Zen Stretching y Flexibilidad con Luciana.
         </p>
         <button onclick="openModalPlanes('todos')" class="w-full text-center bg-[#c5a059] text-stone-950 py-2 px-3 rounded-lg text-[10px] uppercase font-bold tracking-widest hover:bg-[#d4b477] transition italic shadow-sm">
             Explorar Opciones y Valores
@@ -127,7 +127,7 @@
                     Elegí tu Propuesta de Stretching
                 </h3>
                 <p class="text-xs text-stone-600 max-w-xl mx-auto">
-                    Filtrá por modalidad para comparar horarios, aranceles y combinaciones con otras disciplinas de Espacio INYO.
+                    Filtrá por modalidad para comparar horarios, aranceles mensuales y combinaciones con otras disciplinas de Espacio INYO.
                 </p>
             </div>
 
@@ -136,7 +136,7 @@
                 <button onclick="filterModalCards('todos', this)" class="filter-btn text-[10px] uppercase font-bold tracking-widest px-4 py-2 rounded-full border border-stone-900 bg-stone-900 text-white transition">Todos</button>
                 <button onclick="filterModalCards('consciente', this)" class="filter-btn text-[10px] uppercase font-bold tracking-widest px-4 py-2 rounded-full border border-stone-300 bg-white text-stone-700 hover:border-stone-900 transition">Consciente (Belén)</button>
                 <button onclick="filterModalCards('zen', this)" class="filter-btn text-[10px] uppercase font-bold tracking-widest px-4 py-2 rounded-full border border-stone-300 bg-white text-stone-700 hover:border-stone-900 transition">Zen Stretching</button>
-                <button onclick="filterModalCards('postural', this)" class="filter-btn text-[10px] uppercase font-bold tracking-widest px-4 py-2 rounded-full border border-stone-300 bg-white text-stone-700 hover:border-stone-900 transition">Postural & Yoga</button>
+                <button onclick="filterModalCards('flex', this)" class="filter-btn text-[10px] uppercase font-bold tracking-widest px-4 py-2 rounded-full border border-stone-300 bg-white text-stone-700 hover:border-stone-900 transition">Flexibilidad (Luciana)</button>
                 <button onclick="filterModalCards('combos', this)" class="filter-btn text-[10px] uppercase font-bold tracking-widest px-4 py-2 rounded-full border border-stone-300 bg-white text-stone-700 hover:border-stone-900 transition">Combos con HIIT</button>
             </div>
 
@@ -165,23 +165,23 @@
 
                 <!-- 2. Abono Mensual Stretching Consciente -->
                 <div class="modal-plan-card card-consciente bg-white p-6 rounded-lg border-2 border-[#c5a059] shadow-md flex flex-col justify-between relative">
-                    <span class="absolute -top-3 right-4 bg-[#c5a059] text-stone-950 text-[9px] font-bold uppercase tracking-widest px-3 py-0.5 rounded-full shadow">Clase Regular</span>
+                    <span class="absolute -top-3 right-4 bg-[#c5a059] text-stone-950 text-[9px] font-bold uppercase tracking-widest px-3 py-0.5 rounded-full shadow">Consciente</span>
                     <div>
                         <div class="flex justify-between items-start mb-2">
-                            <span class="text-[10px] font-bold uppercase tracking-wider text-stone-600">Membresía Mensual</span>
-                            <span class="text-[9px] bg-stone-100 text-stone-800 px-2 py-0.5 rounded font-bold uppercase">4 Clases / Mes</span>
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-stone-600">Belén González</span>
+                            <span class="text-[9px] bg-stone-100 text-stone-800 px-2 py-0.5 rounded font-bold uppercase">1x Semana</span>
                         </div>
                         <h4 class="text-lg font-bold text-stone-900 mb-1">Stretching Consciente</h4>
                         <div class="text-3xl font-bold text-stone-900 mb-2">$53.000 <span class="text-xs text-stone-500 font-light">/ mes</span></div>
-                        <p class="text-xs text-stone-600 mb-4">Guiado por Belén González para aliviar tensiones, mejorar el descanso y ganar movilidad.</p>
+                        <p class="text-xs text-stone-600 mb-4">Alivio de tensiones, reducción del estrés y mejora del descanso nocturno.</p>
                         <ul class="text-xs space-y-2 text-stone-700 border-t border-stone-100 pt-3 font-medium">
                             <li>• Todos los <strong>Viernes 10:30 HS</strong></li>
-                            <li>• Enfoque en Mindfulness, respiración y conciencia corporal</li>
+                            <li>• Enfoque en Mindfulness, respiración y movilidad suave</li>
                             <li>• Cupos reducidos en Sede Lanús Oeste</li>
                         </ul>
                     </div>
-                    <a href="https://wa.me/541176194825?text=Hola%20Espacio%20INYO!%20Quiero%20asegurar%20mi%20Abono%20Mensual%20de%20Stretching%20Consciente%20(Viernes%2010:30hs)%20por%20$53.000." target="_blank" class="mt-6 block text-center bg-[#c5a059] hover:bg-[#d4b477] text-stone-950 py-3 rounded text-[10px] uppercase font-bold tracking-widest transition shadow">
-                        Asegurar Abono Mensual
+                    <a href="https://wa.me/541176194825?text=Hola%20Espacio%20INYO!%20Quiero%20asegurar%20mi%20Abono%20Mensual%20de%20Stretching%20Consciente%20con%20Bel%C3%A9n%20(Viernes%2010:30hs)%20por%20$53.000." target="_blank" class="mt-6 block text-center bg-[#c5a059] hover:bg-[#d4b477] text-stone-950 py-3 rounded text-[10px] uppercase font-bold tracking-widest transition shadow">
+                        Elegir Stretching Consciente
                     </a>
                 </div>
 
@@ -190,10 +190,11 @@
                     <div>
                         <div class="flex justify-between items-start mb-2">
                             <span class="text-[10px] font-bold uppercase tracking-wider text-amber-800">Terapéutico & Dinámico</span>
-                            <span class="text-[9px] bg-amber-50 text-amber-900 border border-amber-200 px-2 py-0.5 rounded font-bold uppercase">Miofascial</span>
+                            <span class="text-[9px] bg-amber-50 text-amber-900 border border-amber-200 px-2 py-0.5 rounded font-bold uppercase">1x Semana</span>
                         </div>
-                        <h4 class="text-lg font-bold text-stone-900 mb-2">Zen Stretching</h4>
-                        <p class="text-xs text-stone-600 mb-4">Dos variantes según tu necesidad física:</p>
+                        <h4 class="text-lg font-bold text-stone-900 mb-1">Zen Stretching</h4>
+                        <div class="text-3xl font-bold text-stone-900 mb-2">$65.000 <span class="text-xs text-stone-500 font-light">/ mes</span></div>
+                        <p class="text-xs text-stone-600 mb-4">Dos variantes adaptadas a tu necesidad física:</p>
                         <ul class="text-xs space-y-2 text-stone-600 border-t border-stone-100 pt-3">
                             <li>• <strong>Terapéutico:</strong> Todas las edades, dolencias articulares o patologías</li>
                             <li>• <strong>Dinámico (Vie 20:00 hs):</strong> Descarga profunda con foam rolling post-entrenamiento</li>
@@ -203,32 +204,35 @@
                         <a href="https://inyodo.github.io/espacio-inyo-web/zen-stretching.html" target="_blank" class="text-center border border-stone-300 hover:border-stone-900 text-stone-900 py-2.5 rounded text-[10px] uppercase font-bold tracking-widest transition">
                             Ver Web Zen
                         </a>
-                        <a href="https://wa.me/541176194825?text=Hola%20Espacio%20INYO!%20Quisiera%20consultar%20horarios%20y%20valores%20de%20Zen%20Stretching%20(Terap%C3%A9utico%20/%20Din%C3%A1mico)." target="_blank" class="text-center bg-stone-900 hover:bg-stone-700 text-white py-2.5 rounded text-[10px] uppercase font-bold tracking-widest transition">
-                            Consultar
+                        <a href="https://wa.me/541176194825?text=Hola%20Espacio%20INYO!%20Quisiera%20inscribirme%20en%20Zen%20Stretching%20(1x%20semana%20-%20$65.000)." target="_blank" class="text-center bg-stone-900 hover:bg-stone-700 text-white py-2.5 rounded text-[10px] uppercase font-bold tracking-widest transition">
+                            Elegir Zen ($65.000)
                         </a>
                     </div>
                 </div>
 
-                <!-- 4. Flexibilidad, Elongación y Hatha Yoga -->
-                <div class="modal-plan-card card-postural bg-white p-6 rounded-lg border border-stone-200 shadow-sm flex flex-col justify-between">
+                <!-- 4. Flexibilidad y Elongación con Luciana -->
+                <div class="modal-plan-card card-flex bg-white p-6 rounded-lg border border-stone-200 shadow-sm flex flex-col justify-between">
                     <div>
                         <div class="flex justify-between items-start mb-2">
-                            <span class="text-[10px] font-bold uppercase tracking-wider text-stone-500">Equilibrio Postural</span>
-                            <span class="text-[9px] bg-stone-100 text-stone-700 px-2 py-0.5 rounded font-bold uppercase">Con Belén</span>
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-stone-600">Profe Luciana</span>
+                            <span class="text-[9px] bg-stone-100 text-stone-800 px-2 py-0.5 rounded font-bold uppercase">1x o 2x Semana</span>
                         </div>
-                        <h4 class="text-lg font-bold text-stone-900 mb-2">Flexibilidad & Hatha Yoga</h4>
-                        <p class="text-xs text-stone-600 mb-4">Trabajo integral de alineación, apertura articular y respiración guiada.</p>
+                        <h4 class="text-lg font-bold text-stone-900 mb-1">Flexibilidad y Elongación</h4>
+                        <div class="text-2xl font-bold text-stone-900 mb-2">
+                            $53.000 <span class="text-xs text-stone-500 font-light">(1x)</span> <span class="text-stone-300 mx-1">|</span> $67.000 <span class="text-xs text-stone-500 font-light">(2x)</span>
+                        </div>
+                        <p class="text-xs text-stone-600 mb-4">Trabajo integral y dinámico para el equilibrio postural y elasticidad.</p>
                         <ul class="text-xs space-y-2 text-stone-600 border-t border-stone-100 pt-3">
-                            <li>• <strong>Martes y Jueves 14:00 HS:</strong> Flexibilidad y Elongación</li>
-                            <li>• <strong>Martes y Jueves 19:00 HS:</strong> Hatha Yoga</li>
+                            <li>• <strong>Horarios:</strong> Martes y Jueves 14:00 HS</li>
+                            <li>• Elegí asistir 1 vez ($53.000) o 2 veces por semana ($67.000)</li>
                         </ul>
                     </div>
                     <div class="mt-6 grid grid-cols-2 gap-2">
-                        <a href="https://inyodo.github.io/espacio-inyo-web/yoga.html" target="_blank" class="text-center border border-stone-300 hover:border-stone-900 text-stone-900 py-2.5 rounded text-[10px] uppercase font-bold tracking-widest transition">
-                            Ver Web Yoga
+                        <a href="https://wa.me/541176194825?text=Hola%20Espacio%20INYO!%20Quisiera%20inscribirme%20en%20Flexibilidad%20con%20Luciana%201x%20semana%20($53.000)." target="_blank" class="text-center border border-stone-300 hover:border-stone-900 text-stone-900 py-2.5 rounded text-[10px] uppercase font-bold tracking-widest transition">
+                            1x ($53.000)
                         </a>
-                        <a href="https://wa.me/541176194825?text=Hola%20Espacio%20INYO!%20Quisiera%20consultar%20por%20Flexibilidad%20y%20Hatha%20Yoga%20con%20Bel%C3%A9n." target="_blank" class="text-center bg-stone-900 hover:bg-stone-700 text-white py-2.5 rounded text-[10px] uppercase font-bold tracking-widest transition">
-                            Consultar
+                        <a href="https://wa.me/541176194825?text=Hola%20Espacio%20INYO!%20Quisiera%20inscribirme%20en%20Flexibilidad%20con%20Luciana%202x%20semana%20($67.000)." target="_blank" class="text-center bg-stone-900 hover:bg-stone-700 text-white py-2.5 rounded text-[10px] uppercase font-bold tracking-widest transition">
+                            2x ($67.000)
                         </a>
                     </div>
                 </div>
@@ -319,7 +323,7 @@
         </div>
     </section>
 
-    <!-- NUEVO EXPLORADOR INTERACTIVO: ¿QUÉ NECESITA TU CUERPO HOY? -->
+    <!-- EXPLORADOR INTERACTIVO: ¿QUÉ NECESITA TU CUERPO HOY? -->
     <section id="explorador" class="py-24 px-6 bg-[#fcfaf7] border-t border-stone-200 italic text-stone-900">
         <div class="max-w-5xl mx-auto">
             <div class="text-center mb-12 space-y-3">
@@ -374,12 +378,12 @@
                         </div>
                     </div>
                     <div class="bg-stone-50 p-6 border border-stone-200 text-center space-y-4">
-                        <p class="text-[10px] uppercase font-bold tracking-widest text-stone-400">Acceso Directo</p>
+                        <p class="text-[10px] uppercase font-bold tracking-widest text-stone-400">Valor Mensual</p>
                         <div id="need-price" class="text-3xl font-bold text-stone-900">$53.000 <span class="text-xs font-light text-stone-500">/mes</span></div>
                         <a id="need-cta" href="https://wa.me/541176194825?text=Hola%20Espacio%20INYO!%20Explor%C3%A9%20la%20web%20y%20me%20interesa%20Stretching%20Consciente%20con%20Bel%C3%A9n%20(Viernes%2010:30hs)." target="_blank" class="block bg-stone-900 text-white py-3.5 px-4 text-[10px] font-bold uppercase tracking-widest hover:bg-stone-700 transition">
                             Reservar Turno
                         </a>
-                        <button onclick="openModalPlanes('consciente')" class="block w-full text-[10px] uppercase font-bold tracking-widest text-stone-500 hover:text-stone-900 underline underline-offset-4">
+                        <button onclick="openModalPlanes('todos')" class="block w-full text-[10px] uppercase font-bold tracking-widest text-stone-500 hover:text-stone-900 underline underline-offset-4">
                             Comparar todas las opciones
                         </button>
                     </div>
@@ -434,11 +438,14 @@
             <!-- Tarjeta 1: Stretching Consciente -->
             <div class="proposal-item prop-manana stretching-card p-10 flex flex-col justify-between border-t-4 border-[#c5a059]">
                 <div>
-                    <span class="text-[9px] uppercase font-bold tracking-widest bg-[#c5a059]/15 text-stone-800 px-2.5 py-1 inline-block mb-4">Turno Mañana</span>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-[9px] uppercase font-bold tracking-widest bg-[#c5a059]/15 text-stone-800 px-2.5 py-1">Turno Mañana</span>
+                        <span class="text-xs font-bold text-stone-900">$53.000/mes</span>
+                    </div>
                     <h3 class="text-lg font-bold mb-2 tracking-widest">Stretching Consciente</h3>
                     <p class="text-xs text-stone-400 uppercase font-bold tracking-widest mb-6">Guiado por Belén González</p>
                     <p class="text-xs text-stone-600 mb-6 leading-relaxed">
-                        Enfoque en relajación, disminución del estrés, mejora del descanso y movilidad suave guiada con conciencia respiratoria.
+                        Enfoque en relajación, disminución del estrés, mejora del descanso y movilidad suave guiada. (Clase de prueba $20.000 bonificable).
                     </p>
                 </div>
                 <div class="text-left pt-6 border-t border-stone-100 flex justify-between items-center">
@@ -447,7 +454,7 @@
                         <p class="text-xs font-bold text-stone-900">Viernes 10:30 HS</p>
                     </div>
                     <button onclick="openModalPlanes('consciente')" class="text-[10px] font-bold uppercase tracking-tighter text-stone-900 underline underline-offset-4 hover:text-[#c5a059] transition cursor-pointer">
-                        Ver arancel <i class="fas fa-arrow-right ml-1"></i>
+                        Ver opciones <i class="fas fa-arrow-right ml-1"></i>
                     </button>
                 </div>
             </div>
@@ -455,7 +462,10 @@
             <!-- Tarjeta 2: Zen Stretching -->
             <div class="proposal-item prop-noche stretching-card p-10 flex flex-col justify-between border-t-4 border-yellow-800 bg-stone-50 shadow-md">
                 <div>
-                    <span class="text-[9px] uppercase font-bold tracking-widest bg-amber-100 text-amber-900 px-2.5 py-1 inline-block mb-4">Terapéutico & Noche</span>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-[9px] uppercase font-bold tracking-widest bg-amber-100 text-amber-900 px-2.5 py-1">1x Semana</span>
+                        <span class="text-xs font-bold text-stone-900">$65.000/mes</span>
+                    </div>
                     <h3 class="text-lg font-bold mb-2 tracking-widest">Zen Stretching</h3>
                     <p class="text-xs text-stone-400 uppercase font-bold tracking-widest mb-6">Terapéutico & Dinámico</p>
                     <p class="text-xs text-stone-600 mb-6 leading-relaxed">
@@ -474,14 +484,16 @@
                 </div>
             </div>
 
-            <!-- Tarjeta 3: Flexibilidad y Elongación -->
+            <!-- Tarjeta 3: Flexibilidad y Elongación con Luciana -->
             <div class="proposal-item prop-tarde stretching-card p-10 flex flex-col justify-between border-t-4 border-stone-900">
                 <div>
-                    <span class="text-[9px] uppercase font-bold tracking-widest bg-stone-100 text-stone-800 px-2.5 py-1 inline-block mb-4">Turno Tarde</span>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-[9px] uppercase font-bold tracking-widest bg-stone-100 text-stone-800 px-2.5 py-1">1x $53k | 2x $67k</span>
+                    </div>
                     <h3 class="text-lg font-bold mb-2 tracking-widest">Flexibilidad y Elongación</h3>
-                    <p class="text-xs text-stone-400 uppercase font-bold tracking-widest mb-6">Mejora de la postura</p>
+                    <p class="text-xs text-stone-400 uppercase font-bold tracking-widest mb-6">Guiado por Luciana</p>
                     <p class="text-xs text-stone-600 mb-6 leading-relaxed">
-                        Enfoque integral y dinámico para el equilibrio postural, apertura articular y elasticidad muscular progresiva.
+                        Enfoque integral y dinámico para el equilibrio postural, apertura articular y elasticidad progresiva.
                     </p>
                 </div>
                 <div class="text-left pt-6 border-t border-stone-100 flex justify-between items-center">
@@ -489,9 +501,9 @@
                         <p class="text-[9px] uppercase font-bold text-stone-400">Horario</p>
                         <p class="text-xs font-bold text-stone-900">Mar y Jue 14:00 HS</p>
                     </div>
-                    <a href="https://inyodo.github.io/espacio-inyo-web/yoga.html" target="_blank" class="text-[10px] font-bold uppercase tracking-tighter text-stone-900 underline underline-offset-4 hover:text-[#c5a059] transition">
-                        Ver detalle <i class="fas fa-arrow-right ml-1"></i>
-                    </a>
+                    <button onclick="openModalPlanes('flex')" class="text-[10px] font-bold uppercase tracking-tighter text-stone-900 underline underline-offset-4 hover:text-[#c5a059] transition cursor-pointer">
+                        Elegir 1x / 2x <i class="fas fa-arrow-right ml-1"></i>
+                    </button>
                 </div>
             </div>
 
@@ -611,12 +623,12 @@
                 bullets: [
                     "• Liberación miofascial con foam roller",
                     "• Descompresión de columna y caderas",
-                    "• Incluido en Combos HIIT/Calistenia",
-                    "• Recuperación rápida entre sesiones"
+                    "• 1x semana $65.000/mes",
+                    "• También incluido en Combos HIIT/Calistenia"
                 ],
-                price: 'Incluido <span class="text-xs font-light text-stone-500">en Combos HIIT</span>',
-                ctaText: "Ver Zen Stretching",
-                ctaHref: "https://inyodo.github.io/espacio-inyo-web/zen-stretching.html"
+                price: '$65.000 <span class="text-xs font-light text-stone-500">/mes</span>',
+                ctaText: "Reservar Zen Dinámico",
+                ctaHref: "https://wa.me/541176194825?text=Hola%20Espacio%20INYO!%20Me%20interesa%20Zen%20Stretching%20Din%C3%A1mico%20(1x%20semana%20-%20$65.000)."
             },
             dolor: {
                 schedule: "Turnos Adaptados • Todas las Edades",
@@ -626,25 +638,25 @@
                     "• Adaptado a patologías y dolencias",
                     "• Sin cargas ni posiciones forzadas",
                     "• Mejora progresiva de rangos articulares",
-                    "• Acompañamiento personalizado"
+                    "• Frecuencia 1x semana ($65.000/mes)"
                 ],
-                price: 'Consultar <span class="text-xs font-light text-stone-500">Turnos</span>',
-                ctaText: "Consultar por WhatsApp",
-                ctaHref: "https://wa.me/541176194825?text=Hola%20Espacio%20INYO!%20Quisiera%20consultar%20por%20Zen%20Stretching%20Terap%C3%A9utico%20por%20una%20molestia%20f%C3%ADsica."
+                price: '$65.000 <span class="text-xs font-light text-stone-500">/mes</span>',
+                ctaText: "Consultar Turnos",
+                ctaHref: "https://wa.me/541176194825?text=Hola%20Espacio%20INYO!%20Quisiera%20consultar%20turnos%20para%20Zen%20Stretching%20Terap%C3%A9utico%20($65.000/mes)."
             },
             postura: {
-                schedule: "Martes y Jueves • 14:00 HS y 19:00 HS",
-                title: "Flexibilidad, Elongación & Hatha Yoga",
-                desc: "Para quienes pasan muchas horas sentados o buscan corregir el eje postural y ganar elasticidad real. Integra cadenas musculares completas, apertura torácica y control respiratorio.",
+                schedule: "Martes y Jueves 14:00 HS • Profe Luciana",
+                title: "Flexibilidad y Elongación",
+                desc: "Para quienes pasan muchas horas sentados o buscan corregir el eje postural y ganar elasticidad real. Integra cadenas musculares completas, apertura torácica y control respiratorio con Luciana.",
                 bullets: [
                     "• Alineación de columna y hombros",
                     "• Elongación progresiva de cadenas",
-                    "• Turnos siesta (14hs) y tarde (19hs)",
-                    "• Complemento ideal para bienestar diario"
+                    "• 1x semana $53.000 / 2x semana $67.000",
+                    "• Turno tarde: Martes y Jueves 14:00 HS"
                 ],
-                price: 'Ver Web <span class="text-xs font-light text-stone-500">Yoga & Postura</span>',
-                ctaText: "Explorar Horarios",
-                ctaHref: "https://inyodo.github.io/espacio-inyo-web/yoga.html"
+                price: '$53.000 <span class="text-xs font-light text-stone-500">(1x)</span> / $67.000 <span class="text-xs font-light text-stone-500">(2x)</span>',
+                ctaText: "Inscribirme con Luciana",
+                ctaHref: "https://wa.me/541176194825?text=Hola%20Espacio%20INYO!%20Me%20interesa%20Flexibilidad%20y%20Elongaci%C3%B3n%20con%20Luciana%20(Mar/Jue%2014:00hs)."
             }
         };
 

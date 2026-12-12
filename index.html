@@ -303,11 +303,11 @@
 
                 <!-- 3. Stretching Flexibilidad y Fuerza con Luciana -->
                 <div class="modal-plan-card card-flex bg-white p-6 rounded-lg border-2 border-stone-900 shadow-md flex flex-col justify-between relative">
-                    <span class="absolute -top-3 right-4 bg-stone-900 text-white text-[9px] font-bold uppercase tracking-widest px-3 py-0.5 rounded-full shadow">Nuevo Horario 10 HS</span>
+                    <span class="absolute -top-3 right-4 bg-stone-900 text-white text-[9px] font-bold uppercase tracking-widest px-3 py-0.5 rounded-full shadow">5 Cupos por Turno</span>
                     <div>
                         <div class="flex justify-between items-start mb-2">
                             <span class="text-[10px] font-bold uppercase tracking-wider text-stone-600">Profe Luciana</span>
-                            <span class="text-[9px] bg-emerald-50 text-emerald-800 border border-emerald-200 px-2 py-0.5 rounded font-bold uppercase">5 Cupos por Turno</span>
+                            <span class="text-[9px] bg-emerald-50 text-emerald-800 border border-emerald-200 px-2 py-0.5 rounded font-bold uppercase">1x o 2x Semana</span>
                         </div>
                         <h4 class="text-lg font-bold text-stone-900 mb-1">Stretching Flexibilidad y Fuerza</h4>
                         <div class="text-2xl font-bold text-stone-900 mb-2">
@@ -315,15 +315,15 @@
                         </div>
                         <p class="text-xs text-stone-600 mb-4">Trabajo integral de movilidad, elongación y tono postural para ganar rango articular con control.</p>
                         <ul class="text-xs space-y-2 text-stone-600 border-t border-stone-100 pt-3">
-                            <li>• <strong>Horarios:</strong> Martes 10:00 HS (5 lugares) y Jueves 10:00 HS (5 lugares)</li>
+                            <li>• <strong>Horarios:</strong> Martes y Jueves <strong>10:00 HS</strong> y <strong>14:00 HS</strong> (5 lugares disponibles por turno)</li>
                             <li>• Elegí asistir 1 vez ($53.000) o 2 veces por semana ($67.000)</li>
                         </ul>
                     </div>
                     <div class="mt-6 grid grid-cols-2 gap-2">
-                        <a href="https://wa.me/541176194825?text=Hola%20Espacio%20INYO!%20Quisiera%20inscribirme%20en%20Stretching%20Flexibilidad%20y%20Fuerza%20con%20Luciana%201x%20semana%20(Mar%20o%20Jue%2010:00hs%20-%20$53.000)." target="_blank" class="text-center border border-stone-300 hover:border-stone-900 text-stone-900 py-2.5 rounded text-[10px] uppercase font-bold tracking-widest transition">
+                        <a href="https://wa.me/541176194825?text=Hola%20Espacio%20INYO!%20Quisiera%20inscribirme%20en%20Stretching%20Flexibilidad%20y%20Fuerza%20con%20Luciana%201x%20semana%20(Mar%20o%20Jue%2010:00hs%20o%2014:00hs%20-%20$53.000)." target="_blank" class="text-center border border-stone-300 hover:border-stone-900 text-stone-900 py-2.5 rounded text-[10px] uppercase font-bold tracking-widest transition">
                             1x ($53.000)
                         </a>
-                        <a href="https://wa.me/541176194825?text=Hola%20Espacio%20INYO!%20Quisiera%20inscribirme%20en%20Stretching%20Flexibilidad%20y%20Fuerza%20con%20Luciana%202x%20semana%20(Mar%20y%20Jue%2010:00hs%20-%20$67.000)." target="_blank" class="text-center bg-stone-900 hover:bg-stone-700 text-white py-2.5 rounded text-[10px] uppercase font-bold tracking-widest transition">
+                        <a href="https://wa.me/541176194825?text=Hola%20Espacio%20INYO!%20Quisiera%20inscribirme%20en%20Stretching%20Flexibilidad%20y%20Fuerza%20con%20Luciana%202x%20semana%20(Mar%20y%20Jue%2010:00hs%20o%2014:00hs%20-%20$67.000)." target="_blank" class="text-center bg-stone-900 hover:bg-stone-700 text-white py-2.5 rounded text-[10px] uppercase font-bold tracking-widest transition">
                             2x ($67.000)
                         </a>
                     </div>
@@ -554,7 +554,7 @@
             <div class="flex flex-wrap justify-center gap-2 mb-12">
                 <button onclick="filterProposals('all', this)" class="prop-filter-btn explorer-btn-active text-[10px] uppercase font-bold tracking-widest px-5 py-2.5 rounded-full border border-stone-300 bg-white transition">Todas las Propuestas</button>
                 <button onclick="filterProposals('viernes', this)" class="prop-filter-btn text-[10px] uppercase font-bold tracking-widest px-5 py-2.5 rounded-full border border-stone-300 bg-white text-stone-700 hover:border-stone-900 transition">Viernes 10:30 HS (Belén)</button>
-                <button onclick="filterProposals('marjue', this)" class="prop-filter-btn text-[10px] uppercase font-bold tracking-widest px-5 py-2.5 rounded-full border border-stone-300 bg-white text-stone-700 hover:border-stone-900 transition">Mar y Jue 10:00 HS (Luciana)</button>
+                <button onclick="filterProposals('marjue', this)" class="prop-filter-btn text-[10px] uppercase font-bold tracking-widest px-5 py-2.5 rounded-full border border-stone-300 bg-white text-stone-700 hover:border-stone-900 transition">Mar y Jue 10 y 14 HS (Luciana)</button>
                 <button onclick="filterProposals('noche', this)" class="prop-filter-btn text-[10px] uppercase font-bold tracking-widest px-5 py-2.5 rounded-full border border-stone-300 bg-white text-stone-700 hover:border-stone-900 transition">Viernes 20:00 HS (Zen)</button>
             </div>
         </div>
@@ -589,7 +589,7 @@
             <div class="proposal-item prop-marjue stretching-card p-10 flex flex-col justify-between border-t-4 border-stone-900 bg-stone-50 shadow-md">
                 <div>
                     <div class="flex flex-wrap justify-between items-center gap-2 mb-4">
-                        <span class="text-[9px] uppercase font-bold tracking-widest bg-emerald-50 text-emerald-800 border border-emerald-200 px-2.5 py-1 rounded-full">5 cupos Mar / 5 cupos Jue</span>
+                        <span class="text-[9px] uppercase font-bold tracking-widest bg-emerald-50 text-emerald-800 border border-emerald-200 px-2.5 py-1 rounded-full">5 lugares disponibles por turno</span>
                         <span class="text-[10px] font-bold text-stone-900">1x $53k | 2x $67k</span>
                     </div>
                     <h3 class="text-lg font-bold mb-2 tracking-widest">Stretching Flexibilidad y Fuerza</h3>
@@ -600,10 +600,10 @@
                 </div>
                 <div class="text-left pt-6 border-t border-stone-200 flex justify-between items-center">
                     <div>
-                        <p class="text-[9px] uppercase font-bold text-stone-400">Nuevo Horario</p>
-                        <p class="text-xs font-bold text-stone-900">Mar y Jue 10:00 HS</p>
+                        <p class="text-[9px] uppercase font-bold text-stone-400">Horarios</p>
+                        <p class="text-xs font-bold text-stone-900">Mar y Jue • 10:00 HS y 14:00 HS</p>
                     </div>
-                    <button onclick="abrirSeleccionEnModal('flex-fuerza-mar')" class="text-[10px] font-bold uppercase tracking-tighter text-stone-900 underline underline-offset-4 hover:text-[#c5a059] transition cursor-pointer">
+                    <button onclick="abrirSeleccionEnModal('flex-fuerza-mar-10')" class="text-[10px] font-bold uppercase tracking-tighter text-stone-900 underline underline-offset-4 hover:text-[#c5a059] transition cursor-pointer">
                         Elegir turno <i class="fas fa-arrow-right ml-1"></i>
                     </button>
                 </div>
@@ -697,8 +697,8 @@
                 ]
             },
             {
-                id: "flex-fuerza-mar",
-                actividad: "Stretching Flexibilidad y Fuerza (Martes)",
+                id: "flex-fuerza-mar-10",
+                actividad: "Stretching Flexibilidad y Fuerza (Martes 10hs)",
                 profe: "Luciana",
                 profeKey: "Luciana",
                 dias: ["Martes"],
@@ -708,13 +708,13 @@
                 nota: "Trabajo integral de movilidad, elongación y tono postural con control.",
                 planes: [
                     "Clase de prueba ($20.000)",
-                    "Plan 1 vez por semana - Martes ($53.000/mes)",
-                    "Plan 2 veces por semana - Mar y Jue ($67.000/mes)"
+                    "Plan 1 vez por semana - Martes 10hs ($53.000/mes)",
+                    "Plan 2 veces por semana - Mar y Jue 10hs ($67.000/mes)"
                 ]
             },
             {
-                id: "flex-fuerza-jue",
-                actividad: "Stretching Flexibilidad y Fuerza (Jueves)",
+                id: "flex-fuerza-jue-10",
+                actividad: "Stretching Flexibilidad y Fuerza (Jueves 10hs)",
                 profe: "Luciana",
                 profeKey: "Luciana",
                 dias: ["Jueves"],
@@ -724,8 +724,40 @@
                 nota: "Trabajo integral de movilidad, elongación y tono postural con control.",
                 planes: [
                     "Clase de prueba ($20.000)",
-                    "Plan 1 vez por semana - Jueves ($53.000/mes)",
-                    "Plan 2 veces por semana - Mar y Jue ($67.000/mes)"
+                    "Plan 1 vez por semana - Jueves 10hs ($53.000/mes)",
+                    "Plan 2 veces por semana - Mar y Jue 10hs ($67.000/mes)"
+                ]
+            },
+            {
+                id: "flex-fuerza-mar-14",
+                actividad: "Stretching Flexibilidad y Fuerza (Martes 14hs)",
+                profe: "Luciana",
+                profeKey: "Luciana",
+                dias: ["Martes"],
+                horarioTexto: "Martes • 14:00 HS",
+                cupos: 5,
+                estado: "disponible",
+                nota: "Turno tarde de movilidad, elongación progresiva y fortalecimiento postural.",
+                planes: [
+                    "Clase de prueba ($20.000)",
+                    "Plan 1 vez por semana - Martes 14hs ($53.000/mes)",
+                    "Plan 2 veces por semana - Mar y Jue 14hs ($67.000/mes)"
+                ]
+            },
+            {
+                id: "flex-fuerza-jue-14",
+                actividad: "Stretching Flexibilidad y Fuerza (Jueves 14hs)",
+                profe: "Luciana",
+                profeKey: "Luciana",
+                dias: ["Jueves"],
+                horarioTexto: "Jueves • 14:00 HS",
+                cupos: 5,
+                estado: "disponible",
+                nota: "Turno tarde de movilidad, elongación progresiva y fortalecimiento postural.",
+                planes: [
+                    "Clase de prueba ($20.000)",
+                    "Plan 1 vez por semana - Jueves 14hs ($53.000/mes)",
+                    "Plan 2 veces por semana - Mar y Jue 14hs ($67.000/mes)"
                 ]
             },
             {
@@ -997,18 +1029,18 @@
                 ctaHref: "https://wa.me/541176194825?text=Hola%20Espacio%20INYO!%20Explor%C3%A9%20la%20web%20y%20me%20interesa%20Stretching%20Consciente%20con%20Bel%C3%A9n%20(Viernes%2010:30hs)."
             },
             postura: {
-                schedule: "Martes y Jueves 10:00 HS • Profe Luciana (5 cupos/turno)",
+                schedule: "Martes y Jueves 10:00 HS y 14:00 HS • Profe Luciana (5 cupos/turno)",
                 title: "Stretching Flexibilidad y Fuerza",
                 desc: "Para quienes pasan muchas horas sentados o buscan alinear su postura ganando elasticidad y control muscular. Integra movilidad articular, cadenas musculares completas y trabajo respiratorio con Luciana.",
                 bullets: [
                     "• Alineación de columna, hombros y caderas",
                     "• Flexibilidad activa con fortalecimiento",
                     "• 1x semana $53.000 / 2x semana $67.000",
-                    "• 5 lugares disponibles en Martes y Jueves 10:00 HS"
+                    "• 5 lugares disponibles por turno (10:00 HS y 14:00 HS)"
                 ],
                 price: '$53.000 <span class="text-xs font-light text-stone-500">(1x)</span> / $67.000 <span class="text-xs font-light text-stone-500">(2x)</span>',
                 ctaText: "Inscribirme con Luciana",
-                ctaHref: "https://wa.me/541176194825?text=Hola%20Espacio%20INYO!%20Me%20interesa%20Stretching%20Flexibilidad%20y%20Fuerza%20con%20Luciana%20(Mar%20y%20Jue%2010:00hs)."
+                ctaHref: "https://wa.me/541176194825?text=Hola%20Espacio%20INYO!%20Me%20interesa%20Stretching%20Flexibilidad%20y%20Fuerza%20con%20Luciana%20(Mar%20y%20Jue%2010:00hs%20o%2014:00hs)."
             },
             deporte: {
                 schedule: "Viernes 20:00 HS • Descarga Miofascial",
